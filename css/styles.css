@@ -1,0 +1,661 @@
+:root{
+--bege:#c79b68;
+--bege-claro:#dbc1ac;
+--blanco:#ffffff;
+--negro:#000;
+}
+
+html{
+   font-size: 62.5%;
+   box-sizing: border-box;
+}
+
+*, *:before, *:after {
+box-sizing: inherit;
+}
+
+body{
+    background: #f8f2ed;
+    color: var(--negro);
+}
+
+header{
+    background: linear-gradient(--bege);
+    padding: 20px 8%;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    background-color: var(--bege);
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Caveat' cursive;
+}
+
+.logo img{
+    width: 100px;
+    height: 80px;
+    margin-right: 10px;
+}
+
+.nav a{
+    font-size: 2.5rem;
+    text-decoration: none;
+    color: var(--negro);
+    margin-left: 110px;
+}
+
+.nav a:hover{
+    color:var(--blanco);
+}
+
+.nav-links{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav-links .active{
+    border-bottom: 3px solid var(--bege-claro);
+    padding-bottom: 5px;
+}
+
+.visit-btn{
+    background: var(--bege-claro);
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.hero{
+    background-image: url(../imagenes/grano\ de\ cafe.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+.hero-contenet h1{
+    color: var(--blanco);
+    font-size: 4rem;
+    margin-bottom: 110px;
+    text-transform: uppercase;
+}
+
+.menu-section{
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+.menu-section h2{
+    margin-bottom: 30px;
+}
+
+.cards-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    background-color: var(--blanco);
+    padding: 20px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 4px 6px var(--negro);
+}
+
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3{
+    margin: 15px 0 10px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.card p{
+    font-size: 12px;
+    color: var(--negro);
+    margin-bottom: 15px;
+    height: 35px;
+}
+
+.btn-more{
+    display: inline-block;
+    font-size: 12px;
+    color: var(--negro);
+    text-decoration: none;
+    border: 1px solid var(--negro);
+    padding: 5px 15px;
+    background: var(--bege);
+}
+
+.sobre-nosotros{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    background-color: var(--bege-claro);
+}
+.contenedor-imagenes{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.imagen-tazas{
+    min-width: 30%;
+    height: 20px;
+}
+
+.bloque-texto {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    color: var(--negro);
+}
+
+.bloque-texto h2{
+    font-size: 26px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.about-text p{
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.bloque-texto p{
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+footer{
+    text-align: center;
+    padding: 20px 20px;
+    background:var(--bege)
+}
+
+footer p{
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.iconos{
+    text-align: center;
+}
+
+@media (min-width:768px) {
+    header{
+        gap: 1rem;
+    }
+
+    .hero-contenet h1{
+        font-size: 1.8rem;
+    }
+
+    .sobre-nosotros{
+        grid-template-columns: 1fr;
+    }
+
+    .nav a{
+        gap: 0.8rem;
+    }
+}
+
+/*codigos de menu*/
+
+.text-principal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 8%;
+    gap: 40px;
+}
+
+.text h1{
+    font-size: 80px;
+    margin-bottom: 20px;
+    font-family: 'Courgette' , sans-serif;
+}
+
+.text p{
+    font-size: 20px;
+    max-width: 500px;
+    line-height: 1.8;
+}
+
+.image img{
+    width: 550px;
+    border-radius: 30px;
+}
+
+.menu{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 40px;
+    padding: 40px 8%;
+}
+
+.menu-column h2{
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.rejilla{
+    background: var(--bege-claro);
+    border-radius: 3px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.8);
+}
+
+.rejilla img{
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.info{
+    flex: 1;
+}
+
+.info h3{
+    margin-bottom: 2px;
+    color: var(--negro);
+}
+
+.info p{
+    font-size: 14px;
+    color: var(--negro);
+}
+
+.rejilla span{
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--negro);
+}
+
+.copy{
+    background: var(--bege);
+}
+
+@media(max-width:768px){
+    .text-principal{
+        flex-direction: column;
+    }
+
+    .image img{
+        width: 100%;
+    }
+
+    .menu{
+        grid-template-columns: 1fr;
+    }
+
+    .nav{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .text h1{
+        font-size: 50px;
+    }
+}
+
+/*codigos de nosotros*/
+
+.nosotros{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 8%;
+    gap: 20px;
+}
+
+.texto h2{
+    font-size: 80px;
+    margin-bottom: 20px;
+    font-family: 'Courgette' , sans-serif;
+}
+
+.texto h3{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.texto p{
+    font-size: 20px;
+    max-width: 500px;
+    line-height: 1.8;
+}
+
+.imagen img{
+    width: 550px;
+    border-radius: 30px;
+}
+
+.valores{
+    padding: 40px 60px;
+    text-align: center;
+}
+
+.valores h2{
+    font-size: 45px;
+    color: var(--negro);
+    margin-bottom: 50px;
+}
+
+.contenedor-valores{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.icono-rejilla{
+    background-color: var(--blanco);
+    width: 260px;
+    padding: 30px 20px;
+    border-radius: 5px;
+}
+
+.icono-rejilla:hover{
+    font-size: 1.5rem;
+}
+
+.iconos{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.icono-rejilla h3{
+    margin-bottom: 15px;
+    color: var(--bege);
+}
+
+@media(max-width:768px){
+    .nosotros{
+        flex-direction: column;
+    }
+
+    .imagen img{
+        width: 100%;
+    }
+
+
+    .valores{
+        grid-template-columns: 1 fr;
+    }
+
+    .contenedor-valores{
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+        align-items: center;
+    }
+
+    .text h2{
+        font-size: 50px;
+    }
+}
+
+/*codigos de contacto*/
+
+.contacto{
+    padding: 70px 60px;
+}
+
+.titulo{
+    margin-bottom: 50px;
+}
+
+.titulo h2{
+    font-family: Courgette;
+    font-size: 55px;
+    color: var(--negro);
+    margin-bottom: 15px;
+}
+
+.titulo p{
+    font-size: 18px;
+}
+
+.contenedor-contacto{
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.formulario{
+    flex: 1;
+}
+
+.formulario h3{
+    margin-bottom: 25px;
+    color:  var(--negro);
+}
+
+.fila{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+textarea{
+    height: 170px;
+    resize: none;
+}
+
+button{
+    background-color: var(--bege-claro);
+    color: var(--blanco);
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: var(--negro);
+}
+
+.informacion-contacto{
+    max-width: 400px;
+    padding: 20px;
+}
+
+.informacion-contacto h3{
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    color: var(--negro);
+}
+
+.info-item{
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.icono-circular{
+    background-color: var(--bege);
+    color: var(--bege-claro);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.informacion-texto strong{
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 2px;
+}
+
+.informacion-texto p{
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--bege);
+}
+
+.redes{
+    margin-top: 30px;
+}
+
+.redes h4{
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.iconos-sociales{
+    display: flex;
+    gap: 12px;
+}
+
+/*codigos de visitanos*/
+
+.visitanos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding: 60px 80px;
+    align-items: center;
+}
+
+.subtitle{
+    font-size: 25px;
+}
+
+.main-title{
+    font-size: 56px;
+    margin-bottom: 20px;
+    color: var(--bege);
+
+}
+
+.descripcion{
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.info-box{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 180px;
+    height: 150px;
+}
+
+.rejilla-info{
+    background-color: var(--blanco);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.rejilla-info samp{
+    font-size: 28px;
+    color: var(--bege);
+    margin-bottom: 10px;
+}
+
+.rejilla-info h3{
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: var(--bege);
+}
+
+.rejilla-info p{
+    font-size: 14px;
+}
+
+.imagi{
+    display: flex;
+    gap: 20px;
+    height: 350px;
+    width: 450px;
+    object-fit: cover;
+    margin-left: 100px;
+    margin-top: 130px;
+}
+
+.cta-seccion{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cta-seccion h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.cta-seccion p{
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: var(--bege);
+}
+
+@media(min-width: 768px){
+    .visitanos{
+        flex-direction: column;
+    }
+
+    .rejilla-info{
+        flex-direction: column;
+        padding: 20px;
+        grid-template-columns: auto;
+    }
+
+    .info-box{
+        grid-column: 1fr;
+    }
+    .rejilla-info h3{
+        font-size: 20px;
+    }
+}
